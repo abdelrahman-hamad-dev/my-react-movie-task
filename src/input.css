@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Indie Flower';
+  src: url('https://fonts.gstatic.com/s/indieflower/v15/m8JVjfNVeKWVnh3QMuKkFcZVaUuC.woff2') format('woff2');
+  font-display: swap;
+}
+
+body, html, .Home, .details {
+  font-family: 'Indie Flower', cursive, sans-serif;
+}
+
+:root {
+  --color-green-main: #22c55e;
+  --color-green-dark: #166534;
+  --color-orange-main: #ff9800;
+  --color-orange-dark: #c77600;
+  --color-gray-light: #f3f4f6;
+  --color-white: #fff;
+}
+
+.Home, .details {
+  background-image: url('./assets/Images/OIP.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-color: var(--color-green-dark);
+}
+
+.text-green-main {
+  color: var(--color-green-main);
+}
+.text-orange-main {
+  color: var(--color-orange-main);
+}
+.bg-green-main {
+  background-color: var(--color-green-main);
+}
+.bg-orange-main {
+  background-color: var(--color-orange-main);
+}
+.bg-green-dark {
+  background-color: var(--color-green-dark);
+}
+.bg-orange-dark {
+  background-color: var(--color-orange-dark);
+}
+.bg-gray-light {
+  background-color: var(--color-gray-light);
+}
